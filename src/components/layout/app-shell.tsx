@@ -40,7 +40,7 @@ function AppShellInner({
       {/* Desktop sidebar (fixed rail) */}
       {!isMobile ? (
         <div
-          className="fixed inset-y-0 left-0 z-30 transition-[width] duration-200"
+          className="fixed inset-y-0 left-0 z-sticky transition-[width] duration-200"
           style={{ width: sidebarWidth }}
         >
           <Sidebar sections={navSections} />

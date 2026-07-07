@@ -33,7 +33,7 @@ export function DataTableBulkActions<TData>({
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: 12 }}
           transition={{ duration: 0.15 }}
-          className="pointer-events-none fixed inset-x-0 bottom-6 z-40 flex justify-center px-4"
+          className="pointer-events-none fixed inset-x-0 bottom-6 z-banner flex justify-center px-4"
         >
           <div className="pointer-events-auto flex items-center gap-3 rounded-full border bg-popover px-3 py-2 text-popover-foreground shadow-lg">
             <span className="pl-2 text-sm font-medium tabular-nums">

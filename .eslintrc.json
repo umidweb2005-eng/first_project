@@ -1,5 +1,10 @@
 {
-  "extends": ["next/core-web-vitals", "next/typescript"],
+  "root": true,
+  "extends": [
+    "next/core-web-vitals",
+    "next/typescript",
+    "plugin:storybook/recommended"
+  ],
   "rules": {
     "@typescript-eslint/no-unused-vars": [
       "warn",
@@ -9,5 +14,14 @@
       "warn",
       { "prefer": "type-imports", "fixStyle": "inline-type-imports" }
     ]
-  }
+  },
+  "ignorePatterns": [
+    "node_modules/",
+    ".next/",
+    "out/",
+    "build/",
+    "coverage/",
+    "storybook-static/",
+    "next-env.d.ts"
+  ]
 }

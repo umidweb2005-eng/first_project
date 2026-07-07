@@ -192,11 +192,11 @@ export function DataTable<TData, TValue>({
 
       <div className="relative overflow-hidden rounded-lg border">
         <div className="max-h-[70vh] overflow-auto">
-          <Table>
+          <Table aria-busy={isLoading || undefined}>
             <TableHeader
               className={cn(
                 stickyHeader &&
-                  "sticky top-0 z-10 bg-muted/95 backdrop-blur supports-[backdrop-filter]:bg-muted/80"
+                  "sticky top-0 z-docked bg-muted/95 backdrop-blur supports-[backdrop-filter]:bg-muted/80"
               )}
             >
               {table.getHeaderGroups().map((headerGroup) => (

@@ -1,0 +1,33 @@
+import { Meta } from "@storybook/blocks";
+
+<Meta title="Introduction" />
+
+# Warehouse ERP — UI Library
+
+This Storybook is the living reference for the Warehouse ERP **frontend
+foundation**. It documents every reusable component, the design tokens that
+drive them, and the accessibility + responsive expectations they must meet.
+
+> **Backend-agnostic:** nothing here calls an API or contains business logic.
+> These are the primitives all future ERP modules are composed from.
+
+## How this is organized
+
+- **Design Tokens** — colors, typography, spacing, radius, elevation, motion,
+  z-index and icon sizes. Everything visual derives from these.
+- **UI** — primitive components (Button, Input, Select, Dialog, …).
+- **Navigation** — breadcrumb, pagination, search.
+- **Feedback** — spinner, skeleton, empty state, error state, toast.
+- **Table** — the standard enterprise DataTable.
+
+## Conventions
+
+- Toggle **light / dark** with the theme switcher in the toolbar.
+- Use the **Viewport** toolbar to check mobile / tablet / desktop.
+- The **Accessibility** panel runs axe checks on every story.
+
+## Related docs
+
+See the repository `docs/` folder for the full written guides:
+`DESIGN_SYSTEM.md`, `COMPONENT_GUIDELINES.md`, `ACCESSIBILITY_GUIDE.md`,
+`TESTING_GUIDE.md`, and more.

@@ -47,10 +47,14 @@ export interface AlertProps
 const Alert = React.forwardRef<HTMLDivElement, AlertProps>(
   ({ className, variant = "default", icon, children, ...props }, ref) => {
     const Icon = icon === false ? null : (icon ?? defaultIcons[variant ?? "default"]);
+    // Severity-appropriate live semantics: urgent variants assert; the rest
+    // announce politely (and don't interrupt) as a status region.
+    const urgent = variant === "danger" || variant === "warning";
     return (
       <div
         ref={ref}
-        role="alert"
+        role={urgent ? "alert" : "status"}
+        aria-live={urgent ? "assertive" : "polite"}
         className={cn(alertVariants({ variant }), className)}
         {...props}
       >

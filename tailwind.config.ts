@@ -87,6 +87,30 @@ const config: Config = {
         sm: "calc(var(--radius) - 4px)",
         xl: "calc(var(--radius) + 4px)",
       },
+      // Semantic stacking order — mirrors `src/config/z-index.ts`.
+      // Numeric values are unchanged from prior hardcoded usage, so existing
+      // layering is preserved; these just make the intent explicit.
+      zIndex: {
+        hide: "-1",
+        base: "0",
+        docked: "10",
+        sticky: "30",
+        banner: "40",
+        overlay: "50",
+        popover: "60",
+        toast: "70",
+        tooltip: "80",
+      },
+      // Icon sizing scale — mirrors `src/config/icon-sizes.ts` (use as
+      // `size-icon-md`, etc.). Complements the default `size-*` utilities.
+      size: {
+        "icon-xs": "0.75rem",
+        "icon-sm": "0.875rem",
+        "icon-md": "1rem",
+        "icon-lg": "1.25rem",
+        "icon-xl": "1.5rem",
+        "icon-2xl": "2rem",
+      },
       fontFamily: {
         sans: ["var(--font-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
         mono: ["var(--font-mono)", "ui-monospace", "monospace"],
